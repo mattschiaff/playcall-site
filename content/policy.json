@@ -40,6 +40,10 @@
     "text": "The developer deletes support emails, downloaded logs and attachments, and downloaded TestFlight feedback within 90 days after the related issue is resolved. Non-identifying bug notes may be retained as needed. This covers developer-controlled copies, not Apple-managed TestFlight records. Deletion is a developer-operated process, not an automatic feature of PlayCall. Email providers, device backups, and other services may retain separate copies under their own policies. Deleting an email does not delete downloaded attachments or copies in backups. Contact us to request deletion of information you sent to us."
   },
   {
+    "title": "App Store ratings and reviews",
+    "text": "PlayCall saves up to three calendar dates with a successful live-audio start and whether it has attempted an automatic review request. These eligibility records stay on this iPhone and are removed by Clear Local Data or app deletion. After three separate use days, PlayCall may ask Apple to show a rating request during a visit to Settings. Apple decides whether to show the request and manages any rating or review you submit under its own privacy terms. Write a Review in Settings opens the app’s App Store review page."
+  },
+  {
     "title": "Contact and policy updates",
     "text": "PlayCall is operated by Matt Schiaffino. For privacy questions or requests to delete information you sent to us, email playcall.support@gmail.com. The public policy is available at https://mattschiaff.github.io/playcall-site/privacy.html. This policy is effective November 4, 2026. Policy updates will show a new effective date in the app and on the public policy webpage before changed data practices take effect."
   },
