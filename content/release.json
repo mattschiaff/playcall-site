@@ -29,5 +29,6 @@
   "manualUnsubscribeVerified": true,
   "liveWebsiteWaitlistVerified": true,
   "subscriberFooterAddressApproved": true,
-  "singleOptInVerified": true
+  "singleOptInVerified": true,
+  "appStoreURL": "https://apps.apple.com/us/app/playcall-catcher-comms/id6829529862"
 }

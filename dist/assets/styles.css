@@ -7,3 +7,6 @@
 /* Allow long headings, links and enlarged text to reflow without hiding content. */
 h1,h2,h3,a,p,dt,dd,summary{overflow-wrap:anywhere}.site-header{flex-wrap:wrap}.hero>*,.preview-grid>*,.detail-stack>*,.why-section>*,.pricing-section>*,.faq-section>*,.legal-layout>*,.support-layout>*,.article-grid>*{min-width:0}.price{white-space:normal;overflow-wrap:anywhere}.site-header nav{flex-wrap:wrap}
 [hidden]{display:none!important}.waitlist-error{color:#ffbc8c;font-size:.95rem;margin-top:12px}button{font-family:inherit;cursor:pointer;border:0}
+
+/* Keep the download control separate from the trial copy. */
+.hero-signup > .button{margin-top:12px}

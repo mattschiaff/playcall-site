@@ -1,4 +1,4 @@
-# PlayCall — prelaunch website
+# PlayCall website
 
 Live website: https://mattschiaff.github.io/playcall-site/
 
@@ -6,7 +6,11 @@ Separate public source: https://github.com/mattschiaff/playcall-site
 
 This dependency-free Python/static HTML website is separate from the private iPhone application repository. Do not upload native app source, signing files, subscriber exports, diagnostic reports or secrets.
 
-## Verified publication — October 21, 2026
+## App Store landing page update
+
+The download-only site replaces the former signup form with a direct App Store link, a free 14-day trial and an optional one-time purchase. It keeps the existing privacy URL and serves the former signup URLs as informational pages. Historical waitlist configuration is retained as reference only; the site does not load or link to the MailerLite signup form. This change does not modify the MailerLite account, subscriber records, messaging permissions or retention schedule.
+
+## Verified prelaunch publication — October 21, 2026
 
 GitHub Pages build and deployment succeeded. All 24 served pages and assets returned HTTPS 200 and matched the approved release files. Responsive checks passed all 28 cases, including compact widths and 200% text.
 
@@ -28,7 +32,7 @@ Open http://127.0.0.1:8873/ while that Terminal is running. The server serves di
 - Page copy: content/home.html, content/support.html and content/league-rules.html.
 - App privacy sections: content/policy.json; shared HTML and website policy: scripts/build.py.
 - Styling, fonts and authentic app previews: dist/assets/. See ASSET-PROVENANCE.md.
-- Public provider embed: content/mailerlite-form.html and content/waitlist.json. Public form identifiers are not API secrets. Never add provider API keys.
+- Historical provider embed (no longer rendered): content/mailerlite-form.html and content/waitlist.json. Public form identifiers are not API secrets. Never add provider API keys.
 - Verified publication decisions and URLs: content/release.json.
 
 ```sh
@@ -51,4 +55,4 @@ WAITLIST.md, PRIVACY-REVIEW.md and DEPLOYMENT.md retain preparation history. The
 
 ## Single opt-in update — October 21, 2026
 
-The owner requested single opt-in. MailerLite form confirmation is disabled; consent checkbox, CAPTCHA, group identity and unsubscribe remain. Signup/success, welcome-email and website/privacy copy were updated. Existing subscriber records were not changed. The historical double-opt-in publication test above describes the previous setup. The release validator now requires the verified opt-in mode explicitly. No new real signup was submitted through CAPTCHA during this update.
+The owner requested single opt-in. MailerLite form confirmation is disabled; consent checkbox, CAPTCHA, group identity and unsubscribe remain. Signup/success, welcome-email and website/privacy copy were updated. Existing subscriber records were not changed. The historical double-opt-in publication test above describes the previous setup. The prelaunch release validator required the verified opt-in mode explicitly. No new real signup was submitted through CAPTCHA during this update.
